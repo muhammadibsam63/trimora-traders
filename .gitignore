@@ -12,3 +12,6 @@ coverage
 
 .vercel
 .env*
+
+# Wrangler runtime state
+.wrangler/
