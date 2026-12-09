@@ -1,4 +1,5 @@
 # TRIMORA TRADERS
+**Live:** https://trimora-traders.vercel.app  |  **Repo:** https://github.com/muhammadibsam63/trimora-traders
 
 An editorial storefront for a small luxury homeware house: obsidian and
 champagne-gold custom CSS, Playfair/Cormorant display type over DM Sans and
